@@ -2,7 +2,7 @@
   "name": "kdtree",
   "package": "kdtree",
   "version": "1.0.0",
-  "title": "مكتبة kdtree — مكتبة kdtree للغة APL للغة APL",
+  "title": "مكتبة kdtree للغة APL",
   "description": "مكتبة kdtree للغة APL. كلمات عربية للغة APL تلف حزمة kdtree.",
   "entry": "kdtree_funcs.py",
   "license": "PSF-2.0",
