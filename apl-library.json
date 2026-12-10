@@ -1,20 +1,20 @@
 {
-  "name": "kdtree",
-  "package": "kdtree",
-  "version": "1.0.0",
-  "title": "مكتبة kdtree للغة APL",
-  "description": "مكتبة kdtree للغة APL. كلمات عربية للغة APL تلف حزمة kdtree.",
-  "entry": "kdtree_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kdtree"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kdtree"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kdtree"
+ "name": "kdtree",
+ "package": "kdtree",
+ "version": "1.0.0",
+ "title": "مكتبة kdtree للغة APL",
+ "description": "شجرة kd للبحث المكاني بأسماء عربية: إضافة النقاط وإنشاء العُقد الفرعية.",
+ "entry": "kdtree_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kdtree"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kdtree"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kdtree"
 }
