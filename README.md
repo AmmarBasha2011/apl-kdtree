@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة kdtree للغة APL
 
 مكتبة kdtree للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kdtree`.
